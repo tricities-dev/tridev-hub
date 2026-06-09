@@ -1,0 +1,13 @@
+{
+  "id": "seed-next",
+  "groupSlug": "tridev",
+  "href": "https://www.meetup.com/tridev/events/",
+  "groupHref": "https://www.meetup.com/tridev/",
+  "name": "Modular Monoliths with Git Submodules",
+  "featuredImage": "https://secure.meetupstatic.com/photos/event/e/0/1/c/clean_503817372.webp",
+  "description": "TriDev is a monthly software development meetup covering a wide range of topics to mix a wide range of people: code, IoT and maker projects, VR/AR, design, soft skills, leadership, and more. This month: assembling independently deployed projects into a single queryable workspace with git submodules. Doors at 6, talk at 6:15.",
+  "date": "2026-06-09T22:15:00.000Z",
+  "location": "404 S Roan St · Johnson City, TN",
+  "groupName": "TriDev",
+  "groupType": "public"
+}

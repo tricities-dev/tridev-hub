@@ -1,0 +1,6 @@
+[submodule "projects/meetup-scrapper"]
+	path = projects/meetup-scrapper
+	url = https://github.com/tricities-dev/meetup-scrapper
+[submodule "projects/vertex"]
+	path = projects/vertex
+	url = https://github.com/tricities-dev/vertex
